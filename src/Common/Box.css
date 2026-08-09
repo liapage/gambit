@@ -1,0 +1,29 @@
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: var(--box-color);
+    padding: 15px 15px;
+    border-radius: 7px;
+    width: 280px;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.box h1 {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.box h2 {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.box section {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}

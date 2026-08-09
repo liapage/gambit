@@ -1,0 +1,15 @@
+.rewards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.reward {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9em;
+    color: var(--primary-text-color);
+}

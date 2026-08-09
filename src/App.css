@@ -1,0 +1,18 @@
+section {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 15px;
+  gap: 15px;
+}
+
+.topBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  gap: 15px;
+  background-color: var(--background-color);
+  padding: 15px;
+}
